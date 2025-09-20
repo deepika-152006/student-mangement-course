@@ -1,0 +1,23 @@
+features
+package features;
+
+import java.util.ArrayList;
+import models.CourseModel;
+
+public class CourseManagement {
+    private ArrayList<CourseModel> courses = new ArrayList<>();
+
+    public void addCourse(CourseModel course) {
+        courses.add(course);
+        System.out.println(" Course added: " + course.getCourseName());
+    }
+
+    public void deleteCourse(int courseId) {
+        courses.removeIf(c -> c.getCourseId() == courseId);
+        System.out.println("Course deleted with ID: " + courseId);
+    }
+
+    public ArrayList<CourseModel> getCourses() {
+        return courses;
+    }
+}

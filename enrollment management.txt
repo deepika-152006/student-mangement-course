@@ -1,0 +1,17 @@
+enrollment management
+package features;
+
+import models.CourseModel;
+import models.User;
+
+public class EnrollmentManagement {
+    public void enrollStudent(User student, CourseModel course) {
+        student.addCourse(course);
+        System.out.println(  student.getUsername() + " enrolled in " + course.getCourseName());
+    }
+
+    public void removeStudentCourse(User student, CourseModel course) {
+        student.removeCourse(course);
+        System.out.println( course.getCourseName() + " removed from " + student.getUsername());
+    }
+}
